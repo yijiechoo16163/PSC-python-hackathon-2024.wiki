@@ -24,3 +24,7 @@ Instruction to get a local copy up and running follow these simple example steps
    ```sh
    python main.py
    ```
+
+
+[Anaconda]: https://img.shields.io/badge/Anaconda-43b02a?style=for-the-badge&logo=anaconda&logoColor=white
+[Anaconda-url]: https://docs.anaconda.com/anaconda/install/

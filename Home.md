@@ -10,14 +10,18 @@ This project is a 2D platformer game developed using the Ursina game engine. The
 * **Collision Detection**: Accurate collision detection ensures the player interacts correctly with platforms and the ground.
 
 ## Controls
-* Keyboard:
-  * Move Right: Right Arrow (→)
-  * Move Left: Left Arrow (←)
-  * Jump: Up Arrow (↑) or W
-* Gamepad:
-  * Move Right: D-Pad Right
-  * Move Left: D-Pad Left
-  * Jump: A Button
+
+| Keyboard | Role        |
+|------|-------------|
+| left arrow / a     | Move Left   |
+| right arrow / d    | Move Right  |
+| up arrow / w       | Jump        |
+
+| Gamepad| Role        |
+|------|-------------|
+| D-Pad Left     | Move Left   |
+| D-Pad Right    | Move Right  |
+| A Button       | Jump        |
 
 ## Code Structure
 * **Player Initialization**: The player is initialized with a smaller scale and a box collider for accurate collision detection.
